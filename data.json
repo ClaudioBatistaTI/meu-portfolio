@@ -1,0 +1,109 @@
+{
+  "name": "Cláudio Batista",
+  "role": "Educação, Tecnologia e Desenvolvimento de Soluções Digitais",
+  "location": "Espírito Santo, Brasil",
+  "summary": "Profissional com experiência em educação e tecnologia, integrando conhecimentos de informática, matemática e desenvolvimento de sistemas.",
+  "about": "Minha trajetória reúne educação, informática, matemática e desenvolvimento de soluções tecnológicas. Tenho interesse em projetos que aproximem tecnologia, aprendizagem e resolução de problemas reais.",
+  "cardTitle": "Educação + Tecnologia",
+  "cardDescription": "Transformando conhecimento técnico em experiências de aprendizagem e soluções práticas.",
+  "tags": [
+    "Educação",
+    "Tecnologia",
+    "Desenvolvimento Web"
+  ],
+  "facts": [
+    "Bacharel em Sistemas de Informação",
+    "Experiência em docência e informática",
+    "Projetos de desenvolvimento e IoT"
+  ],
+  "skills": [
+    {
+      "category": "Educação",
+      "items": [
+        "Informática",
+        "Matemática",
+        "Planejamento de aulas",
+        "Metodologias ativas"
+      ]
+    },
+    {
+      "category": "Desenvolvimento",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "SQL"
+      ]
+    },
+    {
+      "category": "IoT e sistemas",
+      "items": [
+        "ESP32",
+        "ESP8266",
+        "MQTT",
+        "Node-RED",
+        "Sensores",
+        "Integração de dados"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Professor / Docente de disciplinas técnicas",
+      "org": "Rede de ensino e cursos técnicos",
+      "period": "Experiência em educação profissional",
+      "description": "Atuação em conteúdos de informática, tecnologia, matemática e áreas correlatas. Complete com instituições, datas e atribuições específicas."
+    },
+    {
+      "role": "Monitor de Informática",
+      "org": "Rede municipal de Guarapari",
+      "period": "2017–2021",
+      "description": "Atuação de suporte e acompanhamento de atividades relacionadas à informática na rede municipal."
+    },
+    {
+      "role": "Docente",
+      "org": "CEDTEC",
+      "period": "2011–2015",
+      "description": "Atuação em disciplinas como Física, Matemática, CAD, Informática, Materiais e Metrologia."
+    }
+  ],
+  "education": [
+    {
+      "course": "Bacharelado em Sistemas de Informação",
+      "institution": "CEDTEC",
+      "period": "2011",
+      "detail": "Formação superior."
+    },
+    {
+      "course": "Educação e Tecnologia",
+      "institution": "Formação e cursos complementares",
+      "period": "A complementar",
+      "detail": "Adicione licenciaturas, especializações, certificações e cursos livres."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sistema Inteligente de Monitoramento Ambiental para Escolas",
+      "tech": "ESP32 · IoT · MQTT · Sensores",
+      "description": "Projeto de monitoramento de variáveis ambientais com coleta, transmissão e visualização de dados.",
+      "url": ""
+    },
+    {
+      "name": "Estação meteorológica IoT",
+      "tech": "ESP8266/ESP32 · DHT22 · API · Banco de dados",
+      "description": "Aquisição e apresentação de dados ambientais em dashboard web responsivo.",
+      "url": ""
+    },
+    {
+      "name": "Aplicações educacionais e sistemas web",
+      "tech": "HTML · CSS · JavaScript · PHP · SQL",
+      "description": "Desenvolvimento de recursos digitais, aplicações e materiais de apoio ao ensino.",
+      "url": ""
+    }
+  ],
+  "email": "seuemail@exemplo.com",
+  "linkedin": "",
+  "github": ""
+}
